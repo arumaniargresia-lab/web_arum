@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Web Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🌸 PROFILE WEB SAYA 🌸</h1>
+  </header>
+
+  <!-- NAVBAR ATAS -->
+  <nav class="top">
+    <a href="#" onclick="showPage('home')" class="active">HOME</a>
+    <a href="#" onclick="showPage('galeri')">GALERI</a>
+  </nav>
+
+  <div class="container">
+    <!-- SIDEBAR -->
+    <aside>
+      <nav>
+        <ul>
+          <li><a onclick="showPage('beranda')">Beranda</a></li>
+          <li><a onclick="showPage('profil')">Profil</a></li>
+          <li><a onclick="showPage('kontak')">Kontak</a></li>
+          <li><a onclick="showPage('keluar')">Keluar</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- KONTEN -->
+    <main>
+      <section id="home" class="active">
+        <h2>✨ Selamat Datang di Halaman Home ✨</h2>
+        <p>Ini adalah halaman utama dengan nuansa pink elegan 🌺</p>
+      </section>
+
+      <section id="galeri">
+        <h2>📸 Galeri</h2>
+        <div class="gallery">
+          <img src="galeri.jpg">
+          <img src="galeri1.jpg">
+          <img src="galeri2.jpg">
+        </div>
+      </section>
+
+      <section id="beranda">
+        <h2>✨ Selamat Datang di Beranda ✨</h2>
+        <p>Beranda ini milik Arumaniar Gresia Septiani 🌺</p>
+      </section>
+
+      <section id="profil">
+        <div class="card">
+          <img src="arum.jpg">
+          <h2>🌸 Biodata Diri 🌸</h2>
+          <p><b>Nama:</b> Arumaniar Gresia Septiani</p>
+          <p><b>Asal SMP:</b> SMPN 32 Kota Bekasi</p>
+          <p><b>Sekolah Sekarang:</b> SMKN 6 Kota Bekasi</p>
+          <p><b>Jurusan:</b> Rekayasa Perangkat Lunak</p>
+        </div>
+      </section>
+
+      <section id="kontak">
+        <h2>📞 Kontak</h2>
+        <p>Email: arumaniar998@email.com</p>
+      </section>
+
+      <section id="keluar">
+        <h2>👋 Terima Kasih!</h2>
+        <p>Semoga web ini bermanfaat 💖</p>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
